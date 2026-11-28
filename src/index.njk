@@ -60,16 +60,25 @@ permalink: "{{ i18n[lang].home }}"
 
     <!-- What I do -->
     <section class="services section-dark" id="services">
-        <div class="container">
-            <p class="section-label on-scroll">{{ t.services.label }}</p>
-            <h2 class="section-title on-scroll">{{ t.services.title }}</h2>
-            <p class="section-desc on-scroll">{{ t.services.desc }}</p>
+        <div class="container services-layout">
+            <div class="services-intro">
+                <p class="section-label on-scroll">{{ t.services.label }}</p>
+                <h2 class="section-title on-scroll">{{ t.services.title }}</h2>
+                <p class="section-desc on-scroll">{{ t.services.desc }}</p>
+            </div>
             <ol class="services-grid on-scroll">
                 {%- for service in services %}
+                {%- set s = service[lang] %}
                 <li class="service">
-                    <span class="service-num">{{ "0" if loop.index < 10 }}{{ loop.index }}</span>
-                    <h3>{{ service[lang].title }}</h3>
-                    <p>{{ service[lang].text }}</p>
+                    <span class="service-num" aria-hidden="true">{{ "0" if loop.index < 10 }}{{ loop.index }}</span>
+                    <p class="service-eyebrow">{{ s.eyebrow }}</p>
+                    <h3>{{ s.title }}</h3>
+                    <p class="service-text">{{ s.text }}</p>
+                    <ul class="service-list">
+                        {%- for item in s.items %}
+                        <li>{{ item }}</li>
+                        {%- endfor %}
+                    </ul>
                 </li>
                 {%- endfor %}
             </ol>

@@ -287,26 +287,38 @@ a {
     line-height: 1.6;
 }
 
-/* ---------- What I do ---------- */
+/* ---------- What I do: "How I work" ---------- */
+/* Left: label, title, text (sticky on desktop). Right: 2x2 process cards with big faded numbers. */
 .services {
     padding: 112px 0;
 }
 
+.services-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 64px;
+    align-items: start;
+}
+
+.services-intro {
+    position: sticky;
+    top: 120px;
+}
+
 .services-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1px;
-    margin: 64px 0 0;
+    margin: 0;
     padding: 0;
     list-style: none;
     background: var(--line);
     border: 1px solid var(--line);
-    border-radius: 0;
     overflow: hidden;
 }
 
 .service {
-    padding: 36px 32px 44px;
+    padding: 28px 36px 44px;
     background: var(--page);
     transition: background-color .3s;
 }
@@ -315,6 +327,7 @@ a {
     background: var(--surface);
 }
 
+/* Small green number (also used in the Contact steps) */
 .service-num {
     display: block;
     margin-bottom: 20px;
@@ -323,24 +336,71 @@ a {
     font-size: 14px;
 }
 
+/* In the process cards: big faded number, top right */
+.service .service-num {
+    display: block;
+    margin-bottom: 28px;
+    color: var(--ink);
+    font-family: inherit;
+    opacity: 0.1;
+    font-size: clamp(64px, 7vw, 104px);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    text-align: right;
+}
+
+.service-eyebrow {
+    margin: 0 0 12px;
+    color: var(--accent);
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
 .service h3 {
     margin: 0 0 14px;
-    font-size: 22px;
+    font-size: clamp(24px, 2.2vw, 30px);
     font-weight: 700;
-    line-height: 1.25;
+    line-height: 1.2;
     letter-spacing: -0.02em;
 }
 
-.service p {
+.service-text {
     margin: 0;
     color: var(--ink-2);
     font-size: 16px;
     line-height: 1.6;
 }
 
-@media (max-width: 1024px) {
-    .services-grid {
-        grid-template-columns: repeat(2, 1fr);
+.service-list {
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.service-list li {
+    display: flex;
+    gap: 12px;
+    padding: 5px 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.service-list li::before {
+    content: "—";
+    color: var(--accent);
+}
+
+@media (max-width: 1100px) {
+    .services-layout {
+        grid-template-columns: 1fr;
+        gap: 56px;
+    }
+
+    .services-intro {
+        position: static;
     }
 }
 
@@ -351,11 +411,10 @@ a {
 
     .services-grid {
         grid-template-columns: 1fr;
-        margin-top: 48px;
     }
 
     .service {
-        padding: 28px 24px 32px;
+        padding: 24px 24px 32px;
     }
 }
 
@@ -678,16 +737,11 @@ html[lang="ko"] .project-labels li {
     letter-spacing: 0;
 }
 
-.project-meta {
-    margin: 20px 0 8px;
-    color: var(--ink-3);
-    font-size: 15px;
-}
-
+/* Card title: "Name — short description", regular weight (Oybek's reference) */
 .project-title {
-    margin: 0;
+    margin: 20px 0 0;
     font-size: clamp(22px, 2.4vw, 30px);
-    font-weight: 700;
+    font-weight: 400;
     line-height: 1.2;
     letter-spacing: -0.025em;
 }

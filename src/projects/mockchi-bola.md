@@ -2,13 +2,13 @@
 order: 1
 featured: true
 detail: true
-image: "mockchi images/hero.png"
-cover: "mockchi images/hero.png"
+image: "mockchi images/hero v2.png"
+cover: "mockchi images/hero v2.png"
 categories: [web]
-link: https://scintillating-cassata-02dd83.netlify.app/
+link: https://mockchibola.com/
 links:
   - type: website
-    url: https://scintillating-cassata-02dd83.netlify.app/
+    url: https://mockchibola.com/
 screens:
   - image: "mockchi images/design breakdown1.png"
     pins:
@@ -36,7 +36,7 @@ screens:
           text: "레퍼런스 화면, 랜딩 페이지 리디자인을 위한 EPIC 문서(목표, 범위, 가정, 성공 지표, 유저 스토리), 디자인 아이디어를 얻기 위해 살펴본 경쟁사 랜딩 페이지."
         - title: "기능 기획"
           text: "랜딩 페이지, 온보딩, 레벨 테스트·AI 분석, 대시보드, 캘린더, 학습·연습, 모의고사 분석, 진도, 무료·프리미엄 요금제를 표로 정리했습니다."
-  - image: "mockchi images/Mock bola_FigJam.png"
+  - image: "mockchi images/Sitemap v2.png"
     en:
       title: "Sitemap"
       alt: "FigJam sitemap board: the structure of the Personal and Business landing pages, and the student flow from the landing page to the personal plan"
@@ -64,13 +64,13 @@ screens:
     ko:
       title: "AI 보조 채점"
       alt: "주석이 달린 관리자 답안·피드백 창: 사람의 점수 검증, AI 보조 채점, 답안·피드백 검토"
-  - image: "mockchi images/landing page.png"
+  - image: "mockchi images/landing page  v2.png"
     en:
       title: "Landing page"
-      alt: "Mockchi bola landing page on a laptop and a phone, annotated: simplified navigation, clear hero section and responsive design"
+      alt: "Mockchi landing page on a laptop and a phone, annotated: simplified navigation, clear hero section and responsive design"
     ko:
       title: "랜딩 페이지"
-      alt: "노트북과 휴대폰으로 본 Mockchi bola 랜딩 페이지와 주석: 간결한 내비게이션, 명확한 히어로 섹션, 반응형 디자인"
+      alt: "노트북과 휴대폰으로 본 Mockchi 랜딩 페이지와 주석: 간결한 내비게이션, 명확한 히어로 섹션, 반응형 디자인"
   - image: "mockchi images/student dashboard.png"
     en:
       title: "Student dashboard"
@@ -100,7 +100,7 @@ screens:
       title: "학생 결과"
       alt: "노트북과 휴대폰으로 본 학생 결과 화면과 주석: 상세한 성과 인사이트, 반응형 결과 경험"
 en:
-  name: "Mockchi bola"
+  name: "Mockchi"
   role: "UI/UX Design"
   title: "Realistic mock exams for IELTS, Goethe and Multilevel"
   labels: ["Website", "EdTech", "AI"]
@@ -117,13 +117,13 @@ en:
         value: "CEO, CTO, PM, 5 developers"
       - label: "Platform"
         value: "Web, tablet and mobile"
-    lead: "Mockchi bola is a platform for realistic IELTS, Goethe and Multilevel mock tests, with instant scoring, AI feedback on writing and speaking, and progress tracking over time."
+    lead: "Mockchi is a platform for realistic IELTS, Goethe and Multilevel mock tests, with instant scoring, AI feedback on writing and speaking, and progress tracking over time."
     body: "Students preparing for international exams often feel anxious and have nowhere realistic to practise. Traditional study methods don't recreate the pressure and format of the real tests, which leads to lower confidence and unpredictable results. My job was to make realistic practice clear, judgment-free and easy to follow."
     tldr:
       - question: "What problem did I solve?"
         answer: "Students preparing for international exams often feel anxious and have nowhere realistic to practise. Traditional study methods don't recreate the pressure and format of the real tests, which leads to lower confidence and unpredictable results."
       - question: "What was my role?"
-        answer: "UI/UX Designer on the Mockchi bola team since Jan 2026, working with the CEO, CTO, PM and 5 developers. I designed the landing page, the student workspace, the real exam interfaces and the admin dashboard."
+        answer: "UI/UX Designer on the Mockchi team since Jan 2026, working with the CEO, CTO, PM and 5 developers. I designed the landing page, the student workspace, the real exam interfaces and the admin dashboard."
       - question: "What decisions did I make?"
         answer: "Realistic, timed exam interfaces that mirror real testing conditions. One workspace for sectional practice and full simulations. A centralized admin dashboard for sessions and results, with AI-assisted grading that an admin can verify and adjust."
       - question: "What was the outcome?"
@@ -139,7 +139,7 @@ en:
           text: "Three-quarters of students actively seek stress-reducing exam preparation solutions. Most cannot find one that actually works."
       framing:
         title: "Mock exams shouldn't be complicated for students or learning centers."
-        text: "Traditional mock exam workflows often create unnecessary complexity for both students and administrators. Five key challenges shaped the design direction of Mockchi Bola."
+        text: "Traditional mock exam workflows often create unnecessary complexity for both students and administrators. Five key challenges shaped the design direction of Mockchi."
         pairs:
           - problem: "Fragmented exam preparation"
             problemText: "Students lack a centralized place to practice and track their progress."
@@ -197,7 +197,7 @@ en:
           items: ["UI kit", "Visual"]
       competitors:
         title: "Built differently"
-        columns: ["Mockchi bola", "IELTSstation", "IELTS.gg", "TestGlider"]
+        columns: ["Mockchi", "IELTSstation", "IELTS.gg", "TestGlider"]
         rows:
           - feature: "AI Speed Analysis"
             values: [true, false, false, false]
@@ -246,15 +246,15 @@ en:
           text: "Designed a centralized admin experience that allows learning centers to create exam sessions, manage students, monitor performance, and review results more efficiently."
         - title: "Creating a real exam experience"
           text: "Built intuitive, exam-focused interfaces that simulate real testing environments, helping students practice with confidence and track their progress."
-      ahead: "Mockchi Bola continues to evolve through real-world use at learning centers. Future improvements will focus on simplifying exam workflows, enhancing AI-assisted evaluation, and creating a more personalized learning experience for students."
+      ahead: "Mockchi continues to evolve through real-world use at learning centers. Future improvements will focus on simplifying exam workflows, enhancing AI-assisted evaluation, and creating a more personalized learning experience for students."
     learned:
-      intro: "Designing Mockchi Bola helped me understand how to simplify complex exam workflows while balancing the needs of students, teachers, and administrators. I gained experience in:"
+      intro: "Designing Mockchi helped me understand how to simplify complex exam workflows while balancing the needs of students, teachers, and administrators. I gained experience in:"
       items:
         - title: "Designing scalable interfaces"
         - title: "Maintaining consistency across multiple platforms"
         - title: "Creating intuitive user experiences for real-world educational products"
 ko:
-  name: "Mockchi bola"
+  name: "Mockchi"
   role: "UI/UX 디자인"
   title: "IELTS·Goethe·Multilevel 실전 모의고사 플랫폼"
   labels: ["웹사이트", "에듀테크", "AI"]
@@ -271,13 +271,13 @@ ko:
         value: "CEO, CTO, PM, 개발자 5명"
       - label: "플랫폼"
         value: "웹, 태블릿, 모바일"
-    lead: "Mockchi bola는 IELTS, Goethe, Multilevel 실전 모의고사를 제공하는 플랫폼입니다. 즉각적인 채점, 쓰기·말하기에 대한 AI 피드백, 시간에 따른 학습 진도 추적을 지원합니다."
+    lead: "Mockchi는 IELTS, Goethe, Multilevel 실전 모의고사를 제공하는 플랫폼입니다. 즉각적인 채점, 쓰기·말하기에 대한 AI 피드백, 시간에 따른 학습 진도 추적을 지원합니다."
     body: "국제 시험을 준비하는 학생들은 불안감을 느끼기 쉽고, 실전처럼 연습할 곳이 마땅치 않습니다. 기존 학습 방식은 실제 시험의 긴장감과 형식을 재현하지 못해 자신감이 떨어지고 결과를 예측하기 어렵게 만듭니다. 제 역할은 실전 같은 연습이 명확하고, 평가받는다는 부담 없이, 따라가기 쉽도록 디자인하는 것이었습니다."
     tldr:
       - question: "어떤 문제를 해결했나요?"
         answer: "국제 시험을 준비하는 학생들은 불안감을 느끼기 쉽고, 실전처럼 연습할 곳이 마땅치 않습니다. 기존 학습 방식은 실제 시험의 긴장감과 형식을 재현하지 못해 자신감이 떨어지고 결과를 예측하기 어렵게 만듭니다."
       - question: "제 역할은 무엇이었나요?"
-        answer: "2026년 1월부터 Mockchi bola 팀의 UI/UX 디자이너로 CEO, CTO, PM, 개발자 5명과 함께 일했습니다. 랜딩 페이지, 학생 워크스페이스, 실제 시험 화면, 관리자 대시보드를 디자인했습니다."
+        answer: "2026년 1월부터 Mockchi 팀의 UI/UX 디자이너로 CEO, CTO, PM, 개발자 5명과 함께 일했습니다. 랜딩 페이지, 학생 워크스페이스, 실제 시험 화면, 관리자 대시보드를 디자인했습니다."
       - question: "어떤 결정을 내렸나요?"
         answer: "실제 시험 조건을 그대로 재현한 시간 제한형 시험 화면. 영역별 연습과 실전 모의고사를 하나의 워크스페이스에서. 세션과 결과를 한곳에서 관리하는 통합 관리자 대시보드와, 관리자가 검증하고 조정할 수 있는 AI 보조 채점."
       - question: "결과는 어땠나요?"
@@ -293,7 +293,7 @@ ko:
           text: "학생 4명 중 3명이 시험 스트레스를 줄여 줄 준비 방법을 적극적으로 찾지만, 대부분은 실제로 효과 있는 방법을 찾지 못합니다."
       framing:
         title: "모의고사는 학생에게도, 교육 기관에게도 복잡하지 않아야 합니다."
-        text: "기존 모의고사 방식은 학생과 관리자 모두에게 불필요한 복잡함을 만듭니다. 다섯 가지 핵심 과제가 Mockchi bola의 디자인 방향을 결정했습니다."
+        text: "기존 모의고사 방식은 학생과 관리자 모두에게 불필요한 복잡함을 만듭니다. 다섯 가지 핵심 과제가 Mockchi의 디자인 방향을 결정했습니다."
         pairs:
           - problem: "흩어진 시험 준비"
             problemText: "학생들이 연습하고 진도를 확인할 하나의 공간이 없습니다."
@@ -351,7 +351,7 @@ ko:
           items: ["UI 키트", "비주얼"]
       competitors:
         title: "다르게 만들었습니다"
-        columns: ["Mockchi bola", "IELTSstation", "IELTS.gg", "TestGlider"]
+        columns: ["Mockchi", "IELTSstation", "IELTS.gg", "TestGlider"]
         rows:
           - feature: "AI 속도 분석"
             values: [true, false, false, false]
@@ -400,9 +400,9 @@ ko:
           text: "교육 기관이 시험 세션을 만들고, 학생을 관리하고, 성과를 모니터링하고, 결과를 더 효율적으로 검토할 수 있는 통합 관리자 경험을 디자인했습니다."
         - title: "실전 같은 시험 경험"
           text: "실제 시험 환경을 재현하는 직관적인 시험 중심 인터페이스로, 학생들이 자신 있게 연습하고 진도를 확인할 수 있도록 했습니다."
-      ahead: "Mockchi bola는 교육 기관에서의 실제 사용을 통해 계속 발전하고 있습니다. 앞으로는 시험 흐름을 더 단순하게 만들고, AI 기반 평가를 강화하며, 학생에게 더 개인화된 학습 경험을 제공하는 데 집중할 예정입니다."
+      ahead: "Mockchi는 교육 기관에서의 실제 사용을 통해 계속 발전하고 있습니다. 앞으로는 시험 흐름을 더 단순하게 만들고, AI 기반 평가를 강화하며, 학생에게 더 개인화된 학습 경험을 제공하는 데 집중할 예정입니다."
     learned:
-      intro: "Mockchi bola를 디자인하면서 학생, 교사, 관리자의 요구를 균형 있게 반영하며 복잡한 시험 흐름을 단순화하는 방법을 배웠습니다. 또한 다음 분야에서 경험을 쌓았습니다:"
+      intro: "Mockchi를 디자인하면서 학생, 교사, 관리자의 요구를 균형 있게 반영하며 복잡한 시험 흐름을 단순화하는 방법을 배웠습니다. 또한 다음 분야에서 경험을 쌓았습니다:"
       items:
         - title: "확장 가능한 인터페이스 디자인"
         - title: "여러 플랫폼에서 일관성 유지"

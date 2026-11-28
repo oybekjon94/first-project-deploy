@@ -1,42 +1,58 @@
 [
     {
         "en": {
-            "title": "End-to-end product design",
-            "text": "Discovery, user flows, UI and handoff for web and mobile products."
+            "eyebrow": "Understand the problem",
+            "title": "Discover",
+            "text": "User interviews, market and competitor research, and a clear definition of the problem.",
+            "items": ["User interviews", "Competitor analysis", "Problem definition"]
         },
         "ko": {
-            "title": "엔드 투 엔드 프로덕트 디자인",
-            "text": "웹과 모바일 제품을 위한 디스커버리, 사용자 플로우, UI 디자인, 개발 핸드오프까지."
+            "eyebrow": "문제 이해하기",
+            "title": "리서치",
+            "text": "사용자 인터뷰, 시장·경쟁사 리서치를 통해 문제를 명확하게 정의합니다.",
+            "items": ["사용자 인터뷰", "경쟁사 분석", "문제 정의"]
         }
     },
     {
         "en": {
-            "title": "AI-powered products",
-            "text": "Designing AI features and workflows that people understand and trust."
+            "eyebrow": "Give it structure",
+            "title": "Define",
+            "text": "Personas, journey maps, sitemaps and user flows, prioritized together with the team.",
+            "items": ["Personas & journey maps", "Sitemaps & user flows", "Prioritization"]
         },
         "ko": {
-            "title": "AI 기반 제품",
-            "text": "사람들이 쉽게 이해하고 신뢰할 수 있는 AI 기능과 워크플로를 디자인합니다."
+            "eyebrow": "구조 잡기",
+            "title": "정의",
+            "text": "페르소나, 여정 지도, 사이트맵, 사용자 플로우를 만들고 팀과 함께 우선순위를 정합니다.",
+            "items": ["페르소나 · 여정 지도", "사이트맵 · 사용자 플로우", "우선순위 설정"]
         }
     },
     {
         "en": {
-            "title": "UX research",
-            "text": "Interviews, usability testing and insights that guide product decisions."
+            "eyebrow": "Build the solution",
+            "title": "Design",
+            "text": "Wireframes, high-fidelity UI, components and design systems for web and mobile.",
+            "items": ["Wireframes", "High-fidelity UI", "Design systems"]
         },
         "ko": {
-            "title": "UX 리서치",
-            "text": "사용자 인터뷰와 사용성 테스트로 제품 의사결정을 이끄는 인사이트를 찾습니다."
+            "eyebrow": "솔루션 만들기",
+            "title": "디자인",
+            "text": "웹과 모바일을 위한 와이어프레임, 하이파이 UI, 컴포넌트와 디자인 시스템을 만듭니다.",
+            "items": ["와이어프레임", "하이파이 UI", "디자인 시스템"]
         }
     },
     {
         "en": {
-            "title": "Design systems",
-            "text": "Reusable components and clear guidelines that help teams ship faster."
+            "eyebrow": "Test and improve",
+            "title": "Validate",
+            "text": "Usability testing, A/B testing, iteration and a clean handoff to developers.",
+            "items": ["Usability testing", "A/B testing", "Developer handoff"]
         },
         "ko": {
-            "title": "디자인 시스템",
-            "text": "팀이 더 빠르게 출시할 수 있도록 재사용 가능한 컴포넌트와 명확한 가이드라인을 만듭니다."
+            "eyebrow": "테스트와 개선",
+            "title": "검증",
+            "text": "사용성 테스트, A/B 테스트, 반복 개선을 거쳐 개발팀에 깔끔하게 핸드오프합니다.",
+            "items": ["사용성 테스트", "A/B 테스트", "개발 핸드오프"]
         }
     }
 ]
