@@ -97,6 +97,7 @@ export default function (eleventyConfig) {
             outputDir: "_site/assets/img/",
             urlPath: "/assets/img/",
             fixOrientation: true, // phone photos: apply the EXIF rotation (e.g. upside-down shots)
+            sharpOptions: { limitInputPixels: false }, // very large boards (e.g. GoStans booking flow, 27273px wide) are allowed
         });
 
         return Image.generateHTML(metadata, {
@@ -152,6 +153,7 @@ export default function (eleventyConfig) {
             outputDir: "_site/assets/img/",
             urlPath: "/assets/img/",
             fixOrientation: true, // phone photos: apply the EXIF rotation (e.g. upside-down shots)
+            sharpOptions: { limitInputPixels: false }, // very large boards (e.g. GoStans booking flow, 27273px wide) are allowed
         });
 
         return metadata.webp[0].url;

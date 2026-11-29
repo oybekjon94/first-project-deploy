@@ -2906,6 +2906,18 @@ html[lang="ko"] .persona-facts dt {
     list-style: none;
 }
 
+/* 2 or 4 phases: a 2 × 2 grid, so no card is left alone in a row (e.g. GoStans); one column on phones */
+.phases.phases-2col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 960px) {
+    .phases.phases-2col {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+
 .phases > li {
     position: relative;
     display: flex;

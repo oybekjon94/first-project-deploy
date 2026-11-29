@@ -201,7 +201,8 @@ eleventyComputed:
                 {#- Design process phases. A card can have a list (`items`) and/or a short `text`; a card with
                     neither stays compact (details are added later). `highlight: true` fills a card dark. -#}
                 {%- if c.process.phaseTitle %}<h3 class="case-subtitle on-scroll">{{ c.process.phaseTitle }}</h3>{% endif %}
-                <ol class="phases on-scroll">
+                {%- set stepCount = c.process.steps | length %}
+                <ol class="phases on-scroll{{ ' phases-2col' if stepCount == 4 or stepCount == 2 }}">
                     {%- for step in c.process.steps %}
                     <li class="{{ 'is-highlight ' if step.highlight }}{{ 'is-compact' if not (step.items or step.text) }}">
                         <span class="case-kicker">{{ "0" ~ loop.index if loop.index < 10 else loop.index }}</span>
