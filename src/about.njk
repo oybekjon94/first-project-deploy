@@ -45,6 +45,15 @@ eleventyComputed:
                     <dd>{{ fact.value }}</dd>
                 </div>
                 {%- endfor %}
+                <div>
+                    <dt>{{ a.sections.links }}</dt>
+                    <dd class="fact-social">
+                        <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">{% icon "c:linkedin" %}</a>
+                        <a href="{{ site.behance }}" target="_blank" rel="noopener" aria-label="Behance">{% icon "s:behance" %}</a>
+                        <a href="{{ site.x }}" target="_blank" rel="noopener" aria-label="X (Twitter)">{% icon "s:x" %}</a>
+                        <a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram">{% icon "s:instagram" %}</a>
+                    </dd>
+                </div>
             </dl>
         </div>
     </section>
@@ -103,6 +112,24 @@ eleventyComputed:
                 <li>
                     <span class="row-main">{{ school[lang].name }}</span>
                     <span class="row-side"><span>{{ school[lang].detail }}</span><span class="row-meta">{{ school[lang].period }}</span></span>
+                </li>
+                {%- endfor %}
+            </ul>
+        </section>
+
+        <!-- Licenses & certifications -->
+        <section class="about-block on-scroll">
+            <h2>{{ a.sections.certifications }}</h2>
+            <ul class="rows">
+                {%- for cert in about.certifications %}
+                {%- set logo = cert.logo | certLogo %}
+                <li class="cert-row">
+                    <span class="cert-logo">{% if logo %}<img src="{{ logo }}" alt="" width="56" height="56" loading="lazy">{% endif %}</span>
+                    <span class="cert-text">
+                        <span class="cert-name">{{ cert[lang].name }}</span>
+                        <span class="cert-issuer">{{ cert[lang].issuer }}</span>
+                        <span class="cert-date">{{ cert[lang].date }}</span>
+                    </span>
                 </li>
                 {%- endfor %}
             </ul>

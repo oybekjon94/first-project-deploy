@@ -15,6 +15,14 @@ eleventyComputed:
     <h1 class="section-title reveal">{{ t.blogPage.title }}</h1>
     <p class="section-desc reveal">{{ t.blogPage.desc }}</p>
 
+    {#- Tabs filter posts by `topic`; without JS all posts simply stay visible -#}
+    <div class="filter-tabs reveal" role="group" aria-label="{{ t.blogPage.filterLabel }}">
+        <button type="button" data-filter="all" aria-pressed="true">{{ t.blogPage.all }}<sup>{{ collections.posts | length }}</sup></button>
+        {%- for key, label in t.blog.topics %}
+        <button type="button" data-filter="{{ key }}" aria-pressed="false">{{ label }}<sup>{{ collections.posts | inCategory(key) | length }}</sup></button>
+        {%- endfor %}
+    </div>
+
     <div class="posts-grid">
         {#- asyncEach (not for): the card's image shortcode is async -#}
         {%- asyncEach post in collections.posts %}

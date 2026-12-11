@@ -6,6 +6,7 @@ photos:
     - journal/j7.jpeg
     - journal/j8.jpeg
     - journal/j11.jpeg
+    - journal/mountain.jpg
 en:
     title: Exploring Beyond the Familiar
     text: |

@@ -10,6 +10,21 @@ export default function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("src/assets/js");
     eleventyConfig.addPassthroughCopy("src/assets/images/profile.jpg");
     eleventyConfig.addPassthroughCopy("src/assets/images/case-studies");
+    // Certificate logos (only these files are published — the folder may hold other private images).
+    // Published under a URL-safe name: "new topik & gks.jpeg" → /assets/images/logos/new-topik-gks.jpeg
+    const logoDir = "src/assets/images/organization logos";
+    const logoSlug = (name) => name.toLowerCase().replace(/\.[^.]+$/, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + name.slice(name.lastIndexOf(".")).toLowerCase();
+    // Copied by hand (not passthrough): file names with "&" or "( )" break passthrough in `npm run dev`
+    eleventyConfig.on("eleventy.before", ({ directories }) => {
+        const out = `${directories.output}assets/images/logos`;
+        fs.mkdirSync(out, { recursive: true });
+        for (const c of JSON.parse(fs.readFileSync("src/_data/about.json", "utf8")).certifications || []) {
+            if (c.logo && fs.existsSync(`${logoDir}/${c.logo}`)) fs.copyFileSync(`${logoDir}/${c.logo}`, `${out}/${logoSlug(c.logo)}`);
+        }
+    });
+    // Logo URL, or empty if the file is missing
+    eleventyConfig.addFilter("certLogo", (name) =>
+        name && fs.existsSync(`${logoDir}/${name}`) ? `/assets/images/logos/${logoSlug(name)}` : "");
     eleventyConfig.addPassthroughCopy("src/mockchi-bola.html");
     eleventyConfig.addPassthroughCopy("src/uzbrainai.html");
     eleventyConfig.ignores.add("src/mockchi-bola.html");
@@ -82,8 +97,23 @@ export default function (eleventyConfig) {
     eleventyConfig.addFilter("featured", (projects) => projects.filter((p) => p.data.featured));
 
     // Projects in one category ("all" = every project)
+    // Blog card text: the post body as plain text (headings and an italic "From <book>" line skipped).
+    // The card shows 3 lines of it and ends with "…" (CSS line-clamp).
+    eleventyConfig.addFilter("cardText", (body = "") =>
+        String(body)
+            .split(/\n\s*\n/)
+            .map((para) => para.trim())
+            .filter((para) => para && !para.startsWith("#") && !/^\*[^*][\s\S]*\*$/.test(para))
+            .join(" ")
+            .replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1")
+            .replace(/^\s*(\d+\.|[-*])\s+/gm, "")
+            .replace(/[*_`>]/g, "")
+            .replace(/\s+/g, " ")
+            .slice(0, 400)
+    );
+
     eleventyConfig.addFilter("inCategory", (projects, key) =>
-        key === "all" ? projects : projects.filter((p) => p.data.categories.includes(key))
+        key === "all" ? projects : projects.filter((p) => [].concat(p.data.categories || p.data.topic).includes(key))
     );
 
     // Responsive, compressed images: {% image "src/...png", "alt text", "(min-width: 768px) 50vw, 100vw" %}

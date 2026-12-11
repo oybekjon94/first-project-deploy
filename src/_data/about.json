@@ -101,6 +101,99 @@
             }
         }
     ],
+    "certifications": [
+        {
+            "logo": "kiip.jpeg",
+            "en": {
+                "name": "KIIP Level 5 — Korean Immigration and Integration Program",
+                "issuer": "Ministry of Justice, Republic of Korea",
+                "date": "Issued Dec 2026"
+            },
+            "ko": {
+                "name": "사회통합프로그램(KIIP) 5단계",
+                "issuer": "법무부",
+                "date": "2026.12 발급"
+            }
+        },
+        {
+            "logo": "kita.jpeg",
+            "en": {
+                "name": "Certificate of Completion",
+                "issuer": "Korea International Trade Association (KITA)",
+                "date": "Issued Aug 2024"
+            },
+            "ko": {
+                "name": "수료증",
+                "issuer": "한국무역협회 (KITA)",
+                "date": "2024.08 발급"
+            }
+        },
+        {
+            "logo": "new topik & gks.jpeg",
+            "en": {
+                "name": "TOPIK Level 6",
+                "issuer": "National Institute for International Education (NIIED)",
+                "date": "Issued Aug 2024 · Expired Aug 2026"
+            },
+            "ko": {
+                "name": "TOPIK 6급",
+                "issuer": "국립국제교육원 (NIIED)",
+                "date": "2024.08 발급 · 2026.08 만료"
+            }
+        },
+        {
+            "logo": "qirikki.jpeg",
+            "en": {
+                "name": "Express UX — UI/UX Design Course",
+                "issuer": "42.uz",
+                "date": "Issued Aug 2024"
+            },
+            "ko": {
+                "name": "Express UX — UI/UX 디자인 과정",
+                "issuer": "42.uz",
+                "date": "2024.08 발급"
+            }
+        },
+        {
+            "logo": "new topik & gks.jpeg",
+            "en": {
+                "name": "GKS for Self-Financed Foreign Students",
+                "issuer": "National Institute for International Education (NIIED)",
+                "date": "Issued Mar 2023 · Expired Dec 2023"
+            },
+            "ko": {
+                "name": "GKS 자비유학생 장학금",
+                "issuer": "국립국제교육원 (NIIED)",
+                "date": "2023.03 발급 · 2023.12 만료"
+            }
+        },
+        {
+            "logo": "new topik & gks.jpeg",
+            "en": {
+                "name": "GKS for Self-Financed Foreign Students",
+                "issuer": "National Institute for International Education (NIIED)",
+                "date": "Issued Mar 2022 · Expired Dec 2022"
+            },
+            "ko": {
+                "name": "GKS 자비유학생 장학금",
+                "issuer": "국립국제교육원 (NIIED)",
+                "date": "2022.03 발급 · 2022.12 만료"
+            }
+        },
+        {
+            "logo": "Korean–Foreign Language Translation Review Practice.png",
+            "en": {
+                "name": "Certificate of Completion (Korean–Foreign Language Translation Review Practice)",
+                "issuer": "Korean–Foreign Language Parallel Corpus Project",
+                "date": "Issued Feb 2022"
+            },
+            "ko": {
+                "name": "이수증 (한국어-외국어 번역 검수 실습)",
+                "issuer": "한-외 병렬 말뭉치 구축 사업단",
+                "date": "2022.02 발급"
+            }
+        }
+    ],
     "skills": [
         {
             "en": {

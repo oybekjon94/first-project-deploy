@@ -30,14 +30,14 @@ if ('IntersectionObserver' in window) {
     onScroll.forEach(el => el.classList.add('is-visible'));
 }
 
-// Work page: filter project cards by category
+// Work and Blog pages: filter cards by category / topic
 const filterButtons = document.querySelectorAll('[data-filter]');
 
 filterButtons.forEach(button => button.addEventListener('click', () => {
     const key = button.dataset.filter;
 
     filterButtons.forEach(b => b.setAttribute('aria-pressed', b === button));
-    document.querySelectorAll('.project-card').forEach(card => {
+    document.querySelectorAll('[data-categories]').forEach(card => {
         card.hidden = key !== 'all' && !card.dataset.categories.split(' ').includes(key);
     });
 }));

@@ -1,6 +1,6 @@
 ---
 date: 2026-10-29T09:00:00Z
-topic: process
+topic: product
 cover: designsprint.jpg
 hashtags: ["DesignSprint"]
 en:

@@ -1,6 +1,6 @@
 ---
 date: 2026-10-29
-topic: process
+topic: product
 cover: chaos.jpeg
 hashtags: ["ProblemSolving", "UIUXDesign"]
 en:
